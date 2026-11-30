@@ -15,7 +15,7 @@ require (
 	github.com/resim-ai/api-client v0.70.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/mod v0.42.0
+	golang.org/x/mod v0.43.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 )
 
