@@ -59,7 +59,7 @@ Releases: push a `v*` tag to `main` (GitHub Actions builds and uploads binaries 
 
 ## Writing conventions
 
-Shared across ReSim repos. Full policies: `resim-orient` → Code Comments, Never Post Comments Unsolicited; `/comment-audit` sweeps a branch.
+Shared across SignalFlag repos. Full policies: `resim-orient` → Code Comments, Never Post Comments Unsolicited; `/comment-audit` sweeps a branch.
 
 ### Length
 
